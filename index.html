@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <h1>🐍 SNAKE</h1>
+
+    <div class="scoreboard">
+      <span id="score">Score: 0</span>
+      <span id="high-score">Best: 0</span>
+    </div>
+
+    <div class="board">
+      <canvas id="game" width="600" height="600"></canvas>
+
+      <div id="overlay" class="overlay">
+        <h2 id="message">SNAKE</h2>
+        <p id="description">Ready to play?</p>
+        <button id="start-btn">PLAY</button>
+      </div>
+    </div>
+
+    <p class="instructions">
+      PC: Arrow keys or WASD<br>
+      Mobile: Touch the buttons
+    </p>
+
+    <div class="controls">
+      <button class="up" data-dir="up">▲</button>
+      <div class="middle-controls">
+        <button data-dir="left">◀</button>
+        <button data-dir="down">▼</button>
+        <button data-dir="right">▶</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
