@@ -134,7 +134,7 @@ button:active {
   }
 
   .controls button {
-    width: 58px;
-    height: 50px;
+    width: 120px;
+    height: 100px;
   }
 }
