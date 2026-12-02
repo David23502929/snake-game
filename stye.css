@@ -71,8 +71,8 @@ canvas {
 
 button {
   border: none;
-  border-radius: 10px;
-  padding: 14px 24px;
+  border-radius: 90px;
+  padding: 120px 100px;
   background: lime;
   color: black;
   font-size: 18px;
