@@ -113,6 +113,7 @@ button:active {
   color: lime;
   border: 2px solid lime;
 }
+}
 
 @media (min-width: 800px) {
   .controls {
